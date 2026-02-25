@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>إنشاء حساب</title>
+<style>
+body{font-family:Tahoma;background:#f4f7fb;text-align:center;direction:rtl;}
+.box{background:white;padding:40px;margin:100px auto;max-width:400px;border-radius:15px;box-shadow:0 10px 20px rgba(0,0,0,0.1);}
+input{width:90%;padding:10px;margin:10px;border-radius:8px;border:1px solid #ccc;}
+button{background:#1e88e5;color:white;padding:10px 20px;border:none;border-radius:8px;}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>إنشاء حساب</h2>
+<input id="reg-email" type="email" placeholder="البريد الإلكتروني">
+<input id="reg-password" type="password" placeholder="كلمة المرور">
+<button onclick="register()">تسجيل</button>
+<p><a href="login.html">لديك حساب؟ تسجيل دخول</a></p>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>
